@@ -118,7 +118,7 @@ section.block{padding-block:56px 6px}
 .unit{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s}
 .unit:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--gold-soft)}
 .unit .pic{position:relative;overflow:hidden;background:#e9e0d2}
-.unit .pic img{width:100%;aspect-ratio:var(--thumb);object-fit:cover;transition:transform .5s ease}
+.unit .pic img{width:100%;aspect-ratio:var(--thumb);object-fit:contain;transition:transform .5s ease}
 .unit:hover .pic img{transform:scale(1.05)}
 .unit .size{position:absolute;inset-block-start:12px;inset-inline-start:12px;background:rgba(20,17,15,.82);color:var(--gold-soft);padding:3px 14px;border-radius:999px;font-weight:800;font-size:16px;backdrop-filter:blur(4px)}
 .unit .body{padding:14px 18px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
@@ -127,7 +127,10 @@ section.block{padding-block:56px 6px}
 .unit .go{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:999px;background:var(--ink);color:var(--gold-soft);font-weight:700;font-size:14.5px;transition:background .2s,color .2s;white-space:nowrap}
 .unit:hover .go{background:var(--maroon);color:#fff}
 .unit .go svg{width:16px;height:16px}
-.pager{display:flex;justify-content:space-between;gap:12px;margin-top:26px;flex-wrap:wrap}
+.sizes-title{margin:28px 0 10px;text-align:center;color:var(--muted);font-size:14.5px}
+.sizes{display:grid;grid-template-columns:repeat(auto-fit,minmax(74px,1fr));gap:8px}
+.sizes a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 6px;background:var(--card);border:1px solid var(--line);border-radius:12px;font-weight:700;font-size:14.5px;color:var(--ink-2);transition:all .15s ease}
+.sizes a:hover,.sizes a[aria-current="page"]{background:var(--gold);color:#fff;border-color:var(--gold)}.pager{display:flex;justify-content:space-between;gap:12px;margin-top:26px;flex-wrap:wrap}
 .pager a{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;background:var(--ink);color:var(--gold-soft);font-weight:700;font-size:15.5px;transition:background .2s,transform .15s}
 .pager a:hover{background:var(--maroon);color:#fff;transform:translateY(-2px)}
 .pager svg{width:18px;height:18px}
@@ -430,6 +433,31 @@ section.block{padding-block:56px 6px}
   </div>
 <!--▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅ UNITS* ▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅-->
   <div class="wrap">
+    <section class="block" aria-labelledby="t-about">
+      <div class="sec-head">
+        <span class="eyebrow">Arab Contractors · Avenue Compound</span>
+        <h2 id="t-about">Wohnen und investieren in Hurghada</h2>
+      </div>
+      <div class="story">
+        <div class="txt">
+          <p class="first">Mit dem Avenue Compound in Hurghada am Roten Meer setzt Arab Contractors, ein staatliches ägyptisches Unternehmen mit internationaler Erfahrung, auf Verlässlichkeit, Garantie und Qualität. Die Wohnanlage ist einzigartig in Lage, Wohnungsqualität, Ausstattung und Infrastruktur: Sie liegt direkt gegenüber dem Eingang des Internationalen Flughafens Hurghada im ersten touristischen Wohngebiet der Stadt, El Kawther, und nur eine Minute von der internationalen Touristenpromenade entfernt.</p>
+          <p>Die Wohnungen werden im Ultra-Deluxe-Standard in der Qualität von Arab Contractors übergeben, in vier Typen: Studio sowie Wohnungen mit einem, zwei oder drei Schlafzimmern, von 40 m² bis 145 m². Exklusiv ist die Tiefgarage für Eigentümer, die die gesamte Untergeschossfläche einnimmt und damit die Fläche der ganzen Anlage von 40.000 m². Dazu kommen fünf Swimmingpools und weitläufige Grünflächen, die den Wohnungen einen freien Blick auf Pools, Gärten und die Hauptstraßen bieten. Die Anlage ist auf allen vier Seiten von breiten Straßen umgeben, ohne angrenzende Bebauung.</p>
+          <p>In der Wohnanlage finden Sie einen Health Club mit Fitnessraum, Sauna und Whirlpool, ein Restaurant für Eigentümer, ein Einkaufszentrum und einen Kids Club. Die Gewerbe- und Serviceflächen umfassen 18.000 m². Hinzu kommt die Infrastruktur von El Kawther mit Krankenhäusern, Schulen, Märkten, Restaurants, Cafés, Hotels und internationalen Marken.</p>
+          <p>Flexible Zahlungspläne mit attraktiven Rabatten und Ratenzahlung bis zu 8 Jahren, registrierte offizielle Eigentumsverträge von Arab Contractors mit einem Anteil am Projektgrundstück sowie die feste Verpflichtung zu Qualitätsstandards und Lieferterminen machen das Projekt zu einer verlässlichen Wahl zum Wohnen, als Investition und für Gewerbe in Hurghada am Roten Meer.</p>
+        </div>
+        <aside class="quote" aria-label="Wichtigste Punkte">
+          <h3>Arab Contractors</h3>
+          <p>„Wir bauen den Nahen Osten und Afrika“</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Registrierte, offizielle Eigentumsverträge mit Anteil am Projektgrundstück</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Verpflichtung zu Qualitätsstandards und Lieferterminen</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Flexible Zahlungspläne und Ratenzahlung bis 8 Jahre</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Tiefgarage für Eigentümer über die gesamte Untergeschossfläche</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
     <section class="block" id="units" aria-labelledby="t-units">
       <div class="sec-head">
         <span class="eyebrow">Wählen Sie Ihre Wohnung</span>
@@ -498,42 +526,9 @@ section.block{padding-block:56px 6px}
         </a>
 
       </div>
-      <nav class="pager" aria-label="Seitennavigation">
-        <a href="./de-kontakt.html">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
-          Kontakt
-        </a>
-        <a href="./de-Wohnungen.html">
-          Alle Wohnungen
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-        </a>
-      </nav>
     </section>
 
-    <section class="block" aria-labelledby="t-about">
-      <div class="sec-head">
-        <span class="eyebrow">Arab Contractors · Avenue Compound</span>
-        <h2 id="t-about">Wohnen und investieren in Hurghada</h2>
-      </div>
-      <div class="story">
-        <div class="txt">
-          <p class="first">Mit dem Avenue Compound in Hurghada am Roten Meer setzt Arab Contractors, ein staatliches ägyptisches Unternehmen mit internationaler Erfahrung, auf Verlässlichkeit, Garantie und Qualität. Die Wohnanlage ist einzigartig in Lage, Wohnungsqualität, Ausstattung und Infrastruktur: Sie liegt direkt gegenüber dem Eingang des Internationalen Flughafens Hurghada im ersten touristischen Wohngebiet der Stadt, El Kawther, und nur eine Minute von der internationalen Touristenpromenade entfernt.</p>
-          <p>Die Wohnungen werden im Ultra-Deluxe-Standard in der Qualität von Arab Contractors übergeben, in vier Typen: Studio sowie Wohnungen mit einem, zwei oder drei Schlafzimmern, von 40 m² bis 145 m². Exklusiv ist die Tiefgarage für Eigentümer, die die gesamte Untergeschossfläche einnimmt und damit die Fläche der ganzen Anlage von 40.000 m². Dazu kommen fünf Swimmingpools und weitläufige Grünflächen, die den Wohnungen einen freien Blick auf Pools, Gärten und die Hauptstraßen bieten. Die Anlage ist auf allen vier Seiten von breiten Straßen umgeben, ohne angrenzende Bebauung.</p>
-          <p>In der Wohnanlage finden Sie einen Health Club mit Fitnessraum, Sauna und Whirlpool, ein Restaurant für Eigentümer, ein Einkaufszentrum und einen Kids Club. Die Gewerbe- und Serviceflächen umfassen 18.000 m². Hinzu kommt die Infrastruktur von El Kawther mit Krankenhäusern, Schulen, Märkten, Restaurants, Cafés, Hotels und internationalen Marken.</p>
-          <p>Flexible Zahlungspläne mit attraktiven Rabatten und Ratenzahlung bis zu 8 Jahren, registrierte offizielle Eigentumsverträge von Arab Contractors mit einem Anteil am Projektgrundstück sowie die feste Verpflichtung zu Qualitätsstandards und Lieferterminen machen das Projekt zu einer verlässlichen Wahl zum Wohnen, als Investition und für Gewerbe in Hurghada am Roten Meer.</p>
-        </div>
-        <aside class="quote" aria-label="Wichtigste Punkte">
-          <h3>Arab Contractors</h3>
-          <p>„Wir bauen den Nahen Osten und Afrika“</p>
-          <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Registrierte, offizielle Eigentumsverträge mit Anteil am Projektgrundstück</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Verpflichtung zu Qualitätsstandards und Lieferterminen</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Flexible Zahlungspläne und Ratenzahlung bis 8 Jahre</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Tiefgarage für Eigentümer über die gesamte Untergeschossfläche</li>
-          </ul>
-        </aside>
-      </div>
-    </section>
+    
 
     <section class="block" aria-labelledby="t-hi">
       <div class="sec-head">
@@ -613,6 +608,24 @@ section.block{padding-block:56px 6px}
         <a class="btn btn-ghost" href="tel:+201131572319" title="Anrufen – Wohnungen zum Verkauf in Hurghada">Anrufen</a>
       </div>
     </div>
+
+    <section class="block" aria-labelledby="t-sizes">
+      <p class="sizes-title" id="t-sizes">Alle Wohnungsgrößen entdecken</p>
+      <nav class="sizes" aria-label="Alle Wohnungsgrößen">
+        <a href="https://hurghadaavenue.github.io/de/01-de-studio-wohnung-40qm.html">40 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/02-de-studio-wohnung-50qm.html">50 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/03-de-studio-wohnung-51qm.html">51 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/04-de-ein-schlafzimmer-63qm.html">63 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/05-de-einschlafzimmer-wohnung-68qm.html">68 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/06-de-zwei-schlafzimmer-wohnung-98qm.html">98 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/07-de-zweischlafzimmer-108qm.html">108 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/08-de-zweischlafzimmer-110qm.html">110 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/09-de-zweischlafzimmer-120qm.html">120 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/10-de-dreischlafzimmer-123qm.html">123 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/11-de-dreischlafzimmer-125qm.html">125 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/12-de-dreischlafzimmer-145qm.html">145 m²</a>
+      </nav>
+    </section>
   </div>
 </main>
 
