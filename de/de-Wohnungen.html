@@ -138,7 +138,10 @@ section.block{padding-block:56px 6px}
 .unit .go{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:999px;background:var(--ink);color:var(--gold-soft);font-weight:700;font-size:14.5px;transition:background .2s,color .2s;white-space:nowrap}
 .unit:hover .go{background:var(--maroon);color:#fff}
 .unit .go svg{width:16px;height:16px}@media (max-width:420px){.unit .body{padding:12px 14px 14px;gap:8px}.unit .go{padding:8px 12px;font-size:14px}}
-.pager{display:flex;justify-content:center;gap:10px;margin-top:30px;flex-wrap:wrap}
+.sizes-title{margin:28px 0 10px;text-align:center;color:var(--muted);font-size:14.5px}
+.sizes{display:grid;grid-template-columns:repeat(auto-fit,minmax(74px,1fr));gap:8px}
+.sizes a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 6px;background:var(--card);border:1px solid var(--line);border-radius:12px;font-weight:700;font-size:14.5px;color:var(--ink-2);transition:all .15s ease}
+.sizes a:hover,.sizes a[aria-current="page"]{background:var(--gold);color:#fff;border-color:var(--gold)}.pager{display:flex;justify-content:center;gap:10px;margin-top:30px;flex-wrap:wrap}
 .pager a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:46px;padding:11px 20px;border-radius:999px;background:var(--ink);color:var(--gold-soft);font-weight:700;font-size:15.5px;transition:background .2s,transform .15s}
 .pager a:hover{background:var(--maroon);color:#fff;transform:translateY(-2px)}
 .pager svg{width:18px;height:18px}
@@ -197,7 +200,7 @@ section.block{padding-block:56px 6px}
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="https://hurghadaavenue.github.io/de/de-index.html" title="Luxuswohnungen zum Verkauf im Avenue Compound in Hurghada">
-      <img src="https://hurghadaavenue.github.io/imagesmain/arab contractor hd.jpg" srcset="https://hurghadaavenue.github.io/imagesmain/arab contractor hd.jpg 2x" alt="Arabische Bauunternehmer المقاولون العرب Arab Contractor" width="116" height="117">
+      <img src="https://hurghadaavenue.github.io/imagesmain/arab contractor hd.webp" srcset="https://hurghadaavenue.github.io/imagesmain/arab contractor hd.webp 2x" alt="Arabische Bauunternehmer المقاولون العرب Arab Contractor" width="116" height="117">
       <img class="brand-title" src="eng-photos/Wohnungen zum Verkauf in Hurghada in der Luxus Wohnanlage Avenue.webp" srcset="eng-photos/Wohnungen zum Verkauf in Hurghada in der Luxus Wohnanlage Avenue.webp 2x" alt="Luxuswohnungen zum Verkauf im Avenue Compound in Hurghada" width="528" height="108">
       <img src="eng-photos/Moderne Wohnungen in Hurghada mit Ultra Deluxe Ausstattung zu verkaufen.webp" srcset="eng-photos/Moderne Wohnungen in Hurghada mit Ultra Deluxe Ausstattung zu verkaufen.webp 2x" alt="Wohnungen zum Verkauf in Hurghada in der Luxus-Wohnanlage Avenue" width="116" height="113">
     </a>
@@ -314,6 +317,24 @@ section.block{padding-block:56px 6px}
         <a class="btn btn-ghost" href="tel:+201131572319" title="Anrufen – Wohnungen zum Verkauf in Hurghada">Anrufen</a>
       </div>
     </div>
+
+    <section class="block" aria-labelledby="t-sizes">
+      <p class="sizes-title" id="t-sizes">Alle Wohnungsgrößen entdecken</p>
+      <nav class="sizes" aria-label="Alle Wohnungsgrößen">
+        <a href="https://hurghadaavenue.github.io/de/01-de-studio-wohnung-40qm.html">40 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/02-de-studio-wohnung-50qm.html">50 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/03-de-studio-wohnung-51qm.html">51 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/04-de-ein-schlafzimmer-63qm.html">63 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/05-de-einschlafzimmer-wohnung-68qm.html">68 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/06-de-zwei-schlafzimmer-wohnung-98qm.html">98 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/07-de-zweischlafzimmer-108qm.html">108 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/08-de-zweischlafzimmer-110qm.html">110 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/09-de-zweischlafzimmer-120qm.html">120 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/10-de-dreischlafzimmer-123qm.html">123 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/11-de-dreischlafzimmer-125qm.html">125 m²</a>
+        <a href="https://hurghadaavenue.github.io/de/12-de-dreischlafzimmer-145qm.html">145 m²</a>
+      </nav>
+    </section>
   </div>
 </main>
 
