@@ -1,0 +1,3 @@
+(function(){var R={EGP:1,USD:55.5,EUR:62.2,RUB:.65},S={EGP:"جنيه",USD:"دولار",EUR:"يورو",RUB:"روبل"};function ap(c){document.querySelectorAll('.m').forEach(function(e){e.textContent=Math.round(e.dataset.egp/R[c]).toLocaleString('en-US')+' '+S[c]});document.querySelectorAll('[data-cur]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.cur===c)})}
+var c='EGP';try{c=localStorage.getItem('av_cur')||'EGP'}catch(e){}if(!R[c])c='EGP';ap(c);
+document.addEventListener('click',function(e){var b=e.target.closest('[data-cur]');if(b){c=b.dataset.cur;try{localStorage.setItem('av_cur',c)}catch(e){}ap(c)}})})();
