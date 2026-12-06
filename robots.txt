@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://hurghadaavenue.github.io/sitemap-index.xml
