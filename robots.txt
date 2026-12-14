@@ -1,5 +1,11 @@
 User-agent: *
-Disallow:
 Allow: /
 
+Sitemap: https://hurghadaavenue.github.io/sitemap.xml
+Sitemap: https://hurghadaavenue.github.io/sitemap-ar-img.xml
+Sitemap: https://hurghadaavenue.github.io/sitemap-de-img.xml
+Sitemap: https://hurghadaavenue.github.io/sitemap-en-img.xml
+Sitemap: https://hurghadaavenue.github.io/sitemap-en.xml
 Sitemap: https://hurghadaavenue.github.io/sitemap-index.xml
+Sitemap: https://hurghadaavenue.github.io/sitemap-ru-img.xml
+Sitemap: https://hurghadaavenue.github.io/sitemap-ru.xml
