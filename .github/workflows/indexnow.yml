@@ -1,0 +1,27 @@
+name: IndexNow
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for GitHub Pages to publish
+        run: sleep 120
+      - name: Submit sitemap URLs
+        run: |
+          python3 - <<'PY'
+          import glob, json, re, urllib.request
+          host = "hurghadaavenue.github.io"
+          key = "df5b3673ceda3396dd52f242bd2deec3"
+          urls = set()
+          for f in glob.glob("sitemap*.xml"):
+              if f.endswith("-img.xml") or f == "sitemap-index.xml":
+                  continue
+              urls.update(re.findall(r"<loc>\s*(.*?)\s*</loc>", open(f, encoding="utf-8").read()))
+          body = json.dumps({"host": host, "key": key, "urlList": sorted(urls)}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", body, {"Content-Type": "application/json; charset=utf-8"})
+          print(urllib.request.urlopen(req).status, len(urls))
+          PY
